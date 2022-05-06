@@ -1,4 +1,4 @@
-[깃허브위키 홈](https://github.com/tunEmvegnomb/clone_instagram/wiki)
+[╰(*°▽°*)╯깃허브위키 홈](https://github.com/tunEmvegnomb/clone_instagram/wiki)
 
 개발일지 블로그
 
