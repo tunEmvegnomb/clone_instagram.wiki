@@ -111,5 +111,5 @@ Team TIL은 프로젝트 날짜 별로 작성되었으며, 하루에 오전/점�
 - Problem : 도큐먼트 이해도가 떨어짐
 - Solution : 특강과 실습을 통해 숙련도 올리기
 
-## 🎯 프로젝트 1일차 : 0503,2022
-[팀 TIL 링크])https://github.com/tunEmvegnomb/clone_instagram/wiki/%F0%9F%A4%94-Team-TIL---%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-4%EC%9D%BC%EC%B0%A8-:-0506,-2022)
+## 🎯 프로젝트 4일차 : 0506,2022
+[팀 TIL 링크](https://github.com/tunEmvegnomb/clone_instagram/wiki/%F0%9F%A4%94-Team-TIL---%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-4%EC%9D%BC%EC%B0%A8-:-0506,-2022)
