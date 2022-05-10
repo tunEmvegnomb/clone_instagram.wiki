@@ -12,4 +12,4 @@
 - [5일차]
 - [6일차](https://github.com/tunEmvegnomb/clone_instagram/wiki/%F0%9F%A4%94-Team-TIL-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-6%EC%9D%BC%EC%B0%A8-:-0508,-2022)
 - [7일차](https://github.com/tunEmvegnomb/clone_instagram/wiki/%F0%9F%A4%94-Team-TIL-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-7%EC%9D%BC%EC%B0%A8-:-0509,-2022)
-- [8일차]
+- [8일차](https://github.com/tunEmvegnomb/clone_instagram/wiki/%F0%9F%A4%94-Team-TIL-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-6%EC%9D%BC%EC%B0%A8-:-0508,-2022)
