@@ -15,4 +15,4 @@
 - [8일차](https://github.com/tunEmvegnomb/clone_instagram/wiki/%F0%9F%A4%94-Team-TIL-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-8%EC%9D%BC%EC%B0%A8-:-0510,-2022)
 
 ╰(*°▽°*)╯팀 프로젝트 회고
-- [프로젝트 회고 페이지 링크]()
+- [프로젝트 회고 페이지 링크](https://github.com/tunEmvegnomb/clone_instagram/wiki/%F0%9F%94%AE-%ED%8C%80-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A2%85%EB%A3%8C-%EB%B0%8F-%ED%9A%8C%EA%B3%A0)
